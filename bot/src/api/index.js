@@ -19,7 +19,7 @@ let category = []
 
 bot.hears("Kategory", async (ctx) => {
   try {
-    let res = await axios("http://localhost:9000/api/v1/category");
+    let res = await axios("https://gw-92-production.up.railway.app/api/v1/category");
     category = res.data.allCategory;
 
      let text = category
